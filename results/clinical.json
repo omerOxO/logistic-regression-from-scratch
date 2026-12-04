@@ -1,0 +1,85 @@
+{
+  "fn_cost": 5.0,
+  "sizes": [
+    341,
+    115,
+    113
+  ],
+  "test": {
+    "auc": 1.0,
+    "pr_auc": 1.0,
+    "brier": 0.026708288032441723,
+    "log_loss": 0.11504665283222386,
+    "accuracy": 0.9734513274336283
+  },
+  "validation": {
+    "default": {
+      "threshold": 0.5,
+      "tn": 72,
+      "fp": 0,
+      "fn": 3,
+      "tp": 40,
+      "sensitivity": 0.9302325581395349,
+      "specificity": 1.0,
+      "accuracy": 0.9739130434782609,
+      "expected_cost": 0.13043478260869565
+    },
+    "sensitivity": {
+      "threshold": 0.44233976753897136,
+      "tn": 72,
+      "fp": 0,
+      "fn": 2,
+      "tp": 41,
+      "sensitivity": 0.9534883720930233,
+      "specificity": 1.0,
+      "accuracy": 0.9826086956521739,
+      "expected_cost": 0.08695652173913043
+    },
+    "cost": {
+      "threshold": 0.44233976753897136,
+      "tn": 72,
+      "fp": 0,
+      "fn": 2,
+      "tp": 41,
+      "sensitivity": 0.9534883720930233,
+      "specificity": 1.0,
+      "accuracy": 0.9826086956521739,
+      "expected_cost": 0.08695652173913043
+    }
+  },
+  "held_out": {
+    "default": {
+      "threshold": 0.5,
+      "tn": 71,
+      "fp": 0,
+      "fn": 3,
+      "tp": 39,
+      "sensitivity": 0.9285714285714286,
+      "specificity": 1.0,
+      "accuracy": 0.9734513274336283,
+      "expected_cost": 0.13274336283185842
+    },
+    "sensitivity": {
+      "threshold": 0.44233976753897136,
+      "tn": 71,
+      "fp": 0,
+      "fn": 2,
+      "tp": 40,
+      "sensitivity": 0.9523809523809523,
+      "specificity": 1.0,
+      "accuracy": 0.9823008849557522,
+      "expected_cost": 0.08849557522123894
+    },
+    "cost": {
+      "threshold": 0.44233976753897136,
+      "tn": 71,
+      "fp": 0,
+      "fn": 2,
+      "tp": 40,
+      "sensitivity": 0.9523809523809523,
+      "specificity": 1.0,
+      "accuracy": 0.9823008849557522,
+      "expected_cost": 0.08849557522123894
+    }
+  }
+}
